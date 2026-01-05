@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Studio",
+  "description": "An AI-powered graphic design platform for creating professional images, social media posts, and videos using Gemini. Features advanced text-to-image generation, AI editing, and smart layouts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
